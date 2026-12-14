@@ -1,7 +1,7 @@
 {
   "id": "reze-theme",
   "name": "Reze Theme",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "description": "Reze — violet trầm, viền hairline, góc dứt khoát, Space Grotesk",
   "author": "ptynks",
   "icon": "icon.png",
@@ -81,11 +81,15 @@
     ],
     "blocks": [
       { "type": "space", "size": 283 },
-      { "type": "cover", "width": 105, "height": 105, "corner": 8, "media": ["auto"], "shadow": true,
-        "x": -87, "rotate": -8,
-        "enter": { "keyframes": "pin", "duration": 520 },
-        "states": { "@paused": { "scale": 0.98, "opacity": 0.92 } },
-        "transition": "spring" },
+      { "type": "stack", "align": "center", "blocks": [
+        { "type": "cover", "width": 200, "height": 200, "corner": 8, "media": ["auto"], "shadow": false,
+          "x": -50, "rotate": 8,
+          "enter": { "keyframes": "pin", "duration": 520 },
+          "states": { "@paused": { "scale": 0.98, "opacity": 1 } },
+          "transition": "spring" },
+        { "type": "image", "image": "images/finger.png", "width": 67, "height": 78, "fit": "fit",
+          "x": -33, "y": 101 }
+      ] },
       { "type": "space", "size": 59 },
       { "type": "title" },
       { "type": "space", "size": 2 },

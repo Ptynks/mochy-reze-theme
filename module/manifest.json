@@ -1,7 +1,7 @@
 {
   "id": "reze-theme",
   "name": "Reze Theme",
-  "version": "0.10.0",
+  "version": "0.11.0",
   "description": "Reze — violet trầm, viền hairline, góc dứt khoát, Space Grotesk",
   "author": "ptynks",
   "icon": "icon.png",
@@ -40,8 +40,21 @@
   "player": {
     "name": "Reze",
     "background": [
-      { "type": "image", "image": "images/bg.webp" },
-      { "type": "gradient", "colors": ["#00121216", "#00121216", "#00121216", "#22121216", "#C8121216", "#F8121216"] }
+      {
+        "type": "image",
+        "image": "images/bg.webp"
+      },
+      {
+        "type": "gradient",
+        "colors": [
+          "#00121216",
+          "#00121216",
+          "#00121216",
+          "#22121216",
+          "#C8121216",
+          "#F8121216"
+        ]
+      }
     ],
     "padding": 24,
     "align": "center",
@@ -49,13 +62,28 @@
     "handle": false,
     "keyframes": {
       "pin": {
-        "0%": { "scale": 0.92, "opacity": 0 },
-        "60%": { "scale": 1.01, "easing": "easeOut" },
-        "100%": { "scale": 1, "opacity": 1 }
+        "0%": {
+          "scale": 0.92,
+          "opacity": 0
+        },
+        "60%": {
+          "scale": 1.01,
+          "easing": "easeOut"
+        },
+        "100%": {
+          "scale": 1,
+          "opacity": 1
+        }
       },
       "rise": {
-        "0%": { "y": 10, "opacity": 0 },
-        "100%": { "y": 0, "opacity": 1 }
+        "0%": {
+          "y": 10,
+          "opacity": 0
+        },
+        "100%": {
+          "y": 0,
+          "opacity": 1
+        }
       }
     },
     "styles": {
@@ -63,12 +91,18 @@
         "size": 26,
         "weight": "bold",
         "lines": 1,
-        "enter": { "type": "rise", "delay": 80 }
+        "enter": {
+          "type": "rise",
+          "delay": 80
+        }
       },
       "artist": {
         "size": 14,
         "color": "ink",
-        "enter": { "type": "rise", "delay": 130 }
+        "enter": {
+          "type": "rise",
+          "delay": 130
+        }
       },
       ".label": {
         "size": 10,
@@ -78,55 +112,108 @@
       }
     },
     "header": [
-      { "type": "text", "text": "NOW PLAYING", "class": "label" }
+      {
+        "type": "text",
+        "text": "NOW PLAYING",
+        "class": "label"
+      }
     ],
     "blocks": [
-      { "type": "space", "size": 283 },
-      { "type": "stack", "align": "center", "blocks": [
-        { "type": "cover", "width": 200, "height": 200, "corner": 8, "media": ["auto"], "shadow": false,
-          "x": -50, "rotate": 8,
-          "enter": { "keyframes": "pin", "duration": 520 },
-          "states": { "@paused": { "scale": 0.98, "opacity": 1 } },
-          "transition": "spring" },
-        { "type": "image", "image": "images/finger.png", "width": 60, "height": 65, "fit": "fit",
-          "x": -56, "y": -104, "rotate": 0 }
-      ] },
-      { "type": "space", "size": 4 },
-      { "type": "title", "rotate": 8, "x": 10, "align": "start" },
-      { "type": "space", "size": 2 },
-      { "type": "artist", "rotate": -82, "x": 50, "y": -204, "align": "start" },
-      { "type": "space", "size": 24 },
-      { "type": "progress", "style": "thick", "color": "accent", "track": "#1FF4F4F6", "times": true },
-      { "type": "space", "size": 14 },
-      { "type": "controls", "size": 56, "style": "plain", "icon": "ink", "color": "accent" },
-      { "type": "space", "grow": true },
-      { "type": "text", "text": "{codec} · {quality}", "class": "label" },
-      { "type": "space", "size": 40 }
-    ],
-    "variants": [
-      { "id": "layout", "name": "Layout",
+      {
+        "type": "space",
+        "size": 283
+      },
+      {
+        "type": "stack",
+        "align": "center",
+        "x": -50,
+        "rotate": -10,
         "blocks": [
-          { "type": "space", "size": 283 },
-          { "type": "stack", "align": "center", "x": -50, "blocks": [
-            { "type": "stack", "align": "bottom", "blocks": [
-              { "type": "cover", "width": 200, "height": 200, "corner": 8, "media": ["auto"],
-                "enter": { "keyframes": "pin", "duration": 520 },
-                "states": { "@paused": { "scale": 0.98, "opacity": 1 } },
-                "transition": "spring" },
-              { "type": "title", "align": "start", "wrap": true }
-            ] },
-            { "type": "image", "image": "images/finger.png", "width": 60, "height": 65, "fit": "fit",
-              "x": -56, "y": -104, "rotate": 0 },
-            { "type": "artist", "align": "center", "wrap": true, "rotate": -90, "x": 100 }
-          ] },
-          { "type": "space", "size": 40 },
-          { "type": "progress", "style": "thick", "color": "accent", "track": "#1FF4F4F6", "times": true },
-          { "type": "space", "size": 14 },
-          { "type": "controls", "size": 56, "style": "plain", "icon": "ink", "color": "accent" },
-          { "type": "space", "grow": true },
-          { "type": "text", "text": "{codec} · {quality}", "class": "label" },
-          { "type": "space", "size": 40 }
-        ] }
+          {
+            "type": "stack",
+            "align": "bottom",
+            "blocks": [
+              {
+                "type": "cover",
+                "width": 200,
+                "height": 200,
+                "corner": 8,
+                "media": [
+                  "auto"
+                ],
+                "enter": {
+                  "keyframes": "pin",
+                  "duration": 520
+                },
+                "states": {
+                  "@paused": {
+                    "scale": 0.98,
+                    "opacity": 1
+                  }
+                },
+                "transition": "spring"
+              },
+              {
+                "type": "title",
+                "align": "start",
+                "wrap": true
+              }
+            ]
+          },
+          {
+            "type": "image",
+            "image": "images/finger.png",
+            "width": 60,
+            "height": 65,
+            "fit": "fit",
+            "x": 11,
+            "y": -104,
+            "rotate": 10
+          },
+          {
+            "type": "artist",
+            "align": "center",
+            "wrap": true,
+            "rotate": -90,
+            "x": 100
+          }
+        ]
+      },
+      {
+        "type": "space",
+        "size": 40
+      },
+      {
+        "type": "progress",
+        "style": "thick",
+        "color": "accent",
+        "track": "#1FF4F4F6",
+        "times": true
+      },
+      {
+        "type": "space",
+        "size": 14
+      },
+      {
+        "type": "controls",
+        "size": 56,
+        "style": "plain",
+        "icon": "ink",
+        "color": "accent"
+      },
+      {
+        "type": "space",
+        "grow": true
+      },
+      {
+        "type": "text",
+        "text": "{codec} · {quality}",
+        "class": "label"
+      },
+      {
+        "type": "space",
+        "size": 40
+      }
     ]
   }
 }

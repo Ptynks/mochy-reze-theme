@@ -88,7 +88,7 @@
           "states": { "@paused": { "scale": 0.98, "opacity": 1 } },
           "transition": "spring" },
         { "type": "image", "image": "images/finger.png", "width": 48, "height": 65, "fit": "fit",
-          "x": -60, "y": -100, "rotate": 150 }
+          "x": -60, "y": -100, "rotate": 0 }
       ] },
       { "type": "space", "size": 59 },
       { "type": "title" },

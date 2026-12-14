@@ -43,9 +43,9 @@ module/
 build.sh
 ```
 
-## Current state (v0.6.0)
+## Current state (v0.7.0)
 
-Player style **Reze**: an illustration of Reze holding her hand out, with the album cover resting on it, and a cut-out thumb (`images/finger.png`) drawn over the album's bottom edge so it reads as held. Then title, artist, progress and controls underneath, over a dark scrim.
+Player style **Reze**: an illustration of Reze holding her hand out, with the album cover resting on it, and a cut-out thumb (`images/finger.png`, the original cut, turned by the block's `rotate`) drawn over the album so it reads as held. Then title, artist, progress and controls underneath, over a dark scrim.
 
 Tuned for a 1080×2400 screen at density 2.75 (≈393×873 dp, e.g. Redmi Note 11): the background is pre-cropped to 1080×2400 and the cover/thumb are sized and offset in dp, so a very different screen size will move them off the hand.
 

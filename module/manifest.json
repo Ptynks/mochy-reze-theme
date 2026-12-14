@@ -1,8 +1,8 @@
 {
   "id": "reze-theme",
   "name": "Reze Theme",
-  "version": "0.2.0",
-  "description": "Reze theme",
+  "version": "0.3.0",
+  "description": "Reze — violet trầm, viền hairline, góc dứt khoát, Space Grotesk",
   "author": "ptynks",
   "icon": "icon.png",
   "category": "looks",
@@ -17,6 +17,7 @@
     "dynamicTheme": "false",
     "pureBlack": "false",
     "thumbnailCornerRadius": "8",
+    "playerStyle": "MODULE",
     "blur": "false",
     "elementBlur": "false",
     "enableProgressiveBlur": "false"
@@ -35,5 +36,64 @@
     },
     "press": "mochy",
     "motion": "mochy"
+  },
+  "player": {
+    "name": "Reze",
+    "background": { "type": "color", "color": "#121216" },
+    "padding": 24,
+    "align": "center",
+    "keyframes": {
+      "pin": {
+        "0%": { "scale": 0.92, "opacity": 0 },
+        "60%": { "scale": 1.01, "easing": "easeOut" },
+        "100%": { "scale": 1, "opacity": 1 }
+      },
+      "rise": {
+        "0%": { "y": 10, "opacity": 0 },
+        "100%": { "y": 0, "opacity": 1 }
+      }
+    },
+    "styles": {
+      "title": {
+        "size": 26,
+        "weight": "bold",
+        "lines": 2,
+        "enter": { "type": "rise", "delay": 80 }
+      },
+      "artist": {
+        "size": 14,
+        "color": "inkSoft",
+        "enter": { "type": "rise", "delay": 130 }
+      },
+      ".label": {
+        "size": 10,
+        "upper": true,
+        "spacing": 0.22,
+        "color": "muted"
+      }
+    },
+    "header": [
+      { "type": "text", "text": "NOW PLAYING", "class": "label" }
+    ],
+    "blocks": [
+      { "type": "space", "grow": true },
+      { "type": "cover", "size": 0.72, "corner": 8, "media": ["auto"],
+        "enter": { "keyframes": "pin", "duration": 520 },
+        "states": { "@paused": { "scale": 0.96, "opacity": 0.82 } },
+        "transition": "spring" },
+      { "type": "space", "size": 22 },
+      { "type": "title" },
+      { "type": "space", "size": 6 },
+      { "type": "artist" },
+      { "type": "space", "size": 20 },
+      { "type": "progress", "style": "thick", "color": "accent", "track": "#1FF4F4F6", "times": true },
+      { "type": "space", "size": 14 },
+      { "type": "controls", "size": 56, "style": "plain", "icon": "ink", "color": "accent" },
+      { "type": "space", "size": 18 },
+      { "type": "bottomBar", "style": "cards", "corner": 8, "fill": "#1E1E26", "color": "ink" },
+      { "type": "space", "size": 10 },
+      { "type": "text", "text": "{codec} · {quality}", "class": "label" },
+      { "type": "space", "grow": true }
+    ]
   }
 }

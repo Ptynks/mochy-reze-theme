@@ -6,19 +6,21 @@ Inspired by **Reze** (Chainsaw Man): elegant *Cafe Mode* against the cold, mecha
 
 ## Install
 
-The built zip lives in the repo, so you can grab it directly:
+Two ways in:
+
+**Paste the repo link** — in Mochy, add a module → GitHub, then paste:
 
 ```
-dist/reze-theme.mochyymodule.zip
+github.com/Ptynks/mochy-reze-theme
 ```
 
-1. Download it (raw file, or clone the repo).
-2. In Mochy: **Settings → Modules → Add a module → Add from a file**.
-3. Pick the zip, then open the module's page and flip **Enable**.
+Mochy reads the newest release, so you also get an **update** button when a newer one ships.
 
-Adding a zip with the same `id` again updates the module in place and keeps its switch and settings.
+**Or the file** — download the zip from [Releases](../../releases) (or `dist/`), then **Settings → Modules → Add a module → Add from a file**.
 
-> A GitHub release with the zip is not published yet, so pasting the repo link into Mochy won't find a module. Use the file for now.
+Either way: pick the zip, open the module's page, flip **Enable**.
+
+Adding a module with the same `id` again updates it in place and keeps its switch and settings.
 
 ## Build
 

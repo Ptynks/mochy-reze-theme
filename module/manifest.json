@@ -1,0 +1,39 @@
+{
+  "id": "reze-theme",
+  "name": "Reze Theme",
+  "version": "0.2.0",
+  "description": "Reze — violet trầm, viền hairline, góc dứt khoát, Space Grotesk",
+  "author": "ptynks",
+  "icon": "icon.png",
+  "category": "looks",
+  "subcategory": "theme",
+  "font": {
+    "regular": "fonts/SpaceGrotesk-Regular.ttf",
+    "bold": "fonts/SpaceGrotesk-Bold.ttf",
+    "scope": "app"
+  },
+  "look": {
+    "accentColor": "#6B5B95",
+    "dynamicTheme": "false",
+    "pureBlack": "false",
+    "thumbnailCornerRadius": "8",
+    "blur": "false",
+    "elementBlur": "false",
+    "enableProgressiveBlur": "false"
+  },
+  "theme": {
+    "corners": "square",
+    "outline": 1,
+    "colors": {
+      "background": "#121216",
+      "surface": "#1E1E26",
+      "ink": "#F4F4F6",
+      "muted": "#9CA3AF",
+      "accent": "#6B5B95",
+      "line": "#1FF4F4F6",
+      "press": "#FF4D2D"
+    },
+    "press": "mochy",
+    "motion": "mochy"
+  }
+}

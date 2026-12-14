@@ -43,9 +43,9 @@ module/
 build.sh
 ```
 
-## Current state (v0.11.0)
+## Current state (v0.12.0)
 
-Player style **Reze**: an illustration of Reze holding her hand out, with the album cover resting on it, and a cut-out thumb (`images/finger.png`) drawn over the album so it reads as held. The title sits on the album's bottom edge and the artist runs up its right side like a spine — both placed by **containers** (`stack` with `align: bottom`, `rotate: -90` + `wrap`), not by per-device `x`/`y` nudges.
+Player style **Reze**: an illustration of Reze holding her hand out, with the album cover resting on it, and a cut-out thumb (`images/finger.png`) drawn over the album so it reads as held. The title sits on the album's bottom edge; a **wave visualizer** (`rotate: 90`, `x: 115`) runs up its right side in place of the artist spine.
 
 `designWidth: 393` (the reference screen's width in dp) makes every block scale with the phone's width, so the cover and thumb stay on the hand on **any 20:9 screen**, at any resolution or density. Screens with another aspect ratio drift vertically (the background is cropped to fill and centred, blocks are anchored to the top): 19.5:9 sits ~11 dp low, 16:9 ~87 dp low. Fix by changing the leading `space`.
 

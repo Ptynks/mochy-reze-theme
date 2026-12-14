@@ -33,19 +33,22 @@ The build validates `module/manifest.json` before zipping.
 
 ## Layout
 
-```
+```text
 module/
 ├── manifest.json   # id: reze-theme — never change it
 ├── icon.png        # 512×512
+├── images/bg.webp  # player background, 1080×2400
 └── fonts/          # Space Grotesk 400/700 + OFL.txt
 build.sh
 ```
 
-## Current state (v0.2.0)
+## Current state (v0.4.0)
 
-Mapped from the design system: colours, `outline`, `corners`, `thumbnailCornerRadius`, app-wide Space Grotesk.
+Player style **Reze**: an illustration of Reze holding a green board, with the album cover placed on the board just under her hand, then title, artist, progress and controls underneath, over a dark scrim.
 
-Not yet: custom `player`, `bar`/`mini`, fuse progress, pin-pull button, Detonation Mode.
+Tuned for a 1080×2400 screen at density 2.75 (≈393×873 dp, e.g. Redmi Note 11): the background is pre-cropped to 1080×2400 and the cover is sized and placed in dp, so a very different screen size will move it off the board.
+
+Not yet: `bar`/`mini`, fuse progress, pin-pull button, Detonation Mode.
 
 ## Credits
 

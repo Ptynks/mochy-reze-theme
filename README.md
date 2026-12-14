@@ -43,11 +43,11 @@ module/
 build.sh
 ```
 
-## Current state (v0.7.0)
+## Current state (v0.8.0)
 
 Player style **Reze**: an illustration of Reze holding her hand out, with the album cover resting on it, and a cut-out thumb (`images/finger.png`, the original cut, turned by the block's `rotate`) drawn over the album so it reads as held. Then title, artist, progress and controls underneath, over a dark scrim.
 
-Tuned for a 1080×2400 screen at density 2.75 (≈393×873 dp, e.g. Redmi Note 11): the background is pre-cropped to 1080×2400 and the cover/thumb are sized and offset in dp, so a very different screen size will move them off the hand.
+`designWidth: 393` (the reference screen's width in dp) makes every block scale with the phone's width, so the cover and thumb stay on the hand on **any 20:9 screen**, at any resolution or density. Screens with another aspect ratio drift vertically (the background is cropped to fill and centred, blocks are anchored to the top): 19.5:9 sits ~11 dp low, 16:9 ~87 dp low. Fix by changing the leading `space`.
 
 Not yet: `bar`/`mini`, fuse progress, pin-pull button, Detonation Mode.
 

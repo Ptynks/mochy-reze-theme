@@ -16,7 +16,7 @@ github.com/Ptynks/mochy-reze-theme
 
 Mochy reads the newest release, so you also get an **update** button when a newer one ships.
 
-**Or the file** — download the zip from [Releases](../../releases) (or `dist/`), then **Settings → Modules → Add a module → Add from a file**.
+**Or the file** — download the zip from [Releases](../../releases), then **Settings → Modules → Add a module → Add from a file**.
 
 Either way: pick the zip, open the module's page, flip **Enable**.
 

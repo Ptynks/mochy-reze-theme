@@ -1,7 +1,7 @@
 {
   "id": "reze-theme",
   "name": "Reze Theme",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "Reze — violet trầm, viền hairline, góc dứt khoát, Space Grotesk",
   "author": "ptynks",
   "icon": "icon.png",
@@ -41,7 +41,7 @@
     "name": "Reze",
     "background": [
       { "type": "image", "image": "images/bg.webp" },
-      { "type": "gradient", "colors": ["#00121216", "#00121216", "#00121216", "#1A121216", "#BF121216", "#F7121216"] }
+      { "type": "gradient", "colors": ["#00121216", "#00121216", "#00121216", "#22121216", "#C8121216", "#F8121216"] }
     ],
     "padding": 24,
     "align": "center",
@@ -80,21 +80,23 @@
       { "type": "text", "text": "NOW PLAYING", "class": "label" }
     ],
     "blocks": [
-      { "type": "space", "size": 300 },
-      { "type": "space", "size": 8 },
-      { "type": "cover", "width": 145, "height": 145, "corner": 8, "media": ["auto"], "shadow": true,
+      { "type": "space", "size": 283 },
+      { "type": "cover", "width": 105, "height": 105, "corner": 8, "media": ["auto"], "shadow": true,
+        "x": -87, "rotate": -8,
         "enter": { "keyframes": "pin", "duration": 520 },
         "states": { "@paused": { "scale": 0.98, "opacity": 0.92 } },
         "transition": "spring" },
-      { "type": "space", "size": 16 },
+      { "type": "space", "size": 59 },
       { "type": "title" },
       { "type": "space", "size": 2 },
       { "type": "artist" },
-      { "type": "space", "size": 20 },
+      { "type": "space", "size": 24 },
       { "type": "progress", "style": "thick", "color": "accent", "track": "#1FF4F4F6", "times": true },
-      { "type": "space", "size": 12 },
+      { "type": "space", "size": 14 },
       { "type": "controls", "size": 56, "style": "plain", "icon": "ink", "color": "accent" },
-      { "type": "space", "grow": true }
+      { "type": "space", "grow": true },
+      { "type": "text", "text": "{codec} · {quality}", "class": "label" },
+      { "type": "space", "size": 40 }
     ]
   }
 }

@@ -1,1 +1,1 @@
-build/
+# dist/ chứa zip build ra, được commit để tải trực tiếp từ repo

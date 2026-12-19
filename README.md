@@ -43,13 +43,19 @@ module/
 build.sh
 ```
 
-## Current state (v0.12.0)
+## Current state (v0.16.0)
 
 Player style **Reze**: an illustration of Reze holding her hand out, with the album cover resting on it, and a cut-out thumb (`images/finger.png`) drawn over the album so it reads as held. The title sits on the album's bottom edge; a **wave visualizer** (`rotate: 90`, `x: 115`) runs up its right side in place of the artist spine.
 
 `designWidth: 393` (the reference screen's width in dp) makes every block scale with the phone's width, so the cover and thumb stay on the hand on **any 20:9 screen**, at any resolution or density. Screens with another aspect ratio drift vertically (the background is cropped to fill and centred, blocks are anchored to the top): 19.5:9 sits ~11 dp low, 16:9 ~87 dp low. Fix by changing the leading `space`.
 
-Not yet: `bar`/`mini`, fuse progress, pin-pull button, Detonation Mode.
+There is also a custom **mini player**: a surface→background gradient fill inside the pill, title + current line on the left, like / play-pause / next on the right using the same icons as the player. The like button pops at 40% scale. Mochy still draws the cover itself, so it keeps growing into the player.
+
+The **nav bar** uses the same fill, sharp corners and hairline outline; its lit tab is a violet outlined marker instead of a filled pill, and its label only shows for the selected tab. Both bars share the 64 dp / 24 dp pill geometry. No shader involved, so they work on older Android too.
+
+The **Reze Theme settings page** (Settings → Modules → Reze Theme) hosts the `miniBgMode` option: the mini player background can be a colour gradient, a still image (`images/bg.webp`, blurred) or a looping GIF (`images/mini-loop.gif`), switched live by `when` conditions on three background layers. The page also exposes a few safe app settings as a sample.
+
+Not yet: glass/AGSL shader, pin-pull button, Detonation Mode.
 
 ## Credits
 

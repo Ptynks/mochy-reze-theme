@@ -48,7 +48,7 @@ module/
 build.sh
 ```
 
-## Current state (v0.17.2)
+## Current state (v0.17.4)
 
 Player style **Reze**: an illustration of Reze holding her hand out, with the album cover resting on it, and a cut-out thumb (`images/finger.png`) drawn over the album so it reads as held. The title sits on the album's bottom edge; a **wave visualizer** (`rotate: 90`, `x: 115`) runs up its right side in place of the artist spine.
 
@@ -60,7 +60,7 @@ The **nav bar** uses the same fill, sharp corners and hairline outline; its lit 
 
 The **Reze Theme settings page** (Settings → Modules → Reze Theme) hosts the `miniBgMode` option: the mini player background can be a colour gradient, a still image (`images/bg.webp`, blurred) or a looping GIF (`images/mini-loop.gif`), switched live by `when` conditions on three background layers. The page also exposes a few safe app settings as a sample.
 
-The player controls row also has a **like button** using bow icons: white (`icons/bow.png`) when the song is not liked, violet (`icons/bow-on.png`) when it is. The four buttons share an 8 dp gap and 80/96/80/80 dp sizes so the row fits the 393 dp reference width — five 96 dp buttons overflow and get squeezed.
+The player controls row also has a **like button** using bow icons: white (`icons/bow.png`) when the song is not liked, violet (`icons/bow-on.png`) when it is, plus a **lyrics button** (`icons/lyrics.png`, `action: lyrics`) at the left end. Five buttons share a 2 dp gap and 56/68/84/68/56 dp sizes: the row totals 344 dp inside the real 345 dp budget (`designWidth 393 − 2×padding 24`), with 128 dp on each side of play/pause so it sits dead centre. Bigger sizes just get squeezed.
 
 Not yet: glass/AGSL shader, pin-pull button, Detonation Mode.
 

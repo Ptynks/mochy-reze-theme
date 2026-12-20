@@ -1,0 +1,12 @@
+{
+  "look": {
+    "accentColor": "#4c3096",
+    "dynamicTheme": "false",
+    "pureBlack": "false",
+    "thumbnailCornerRadius": "8",
+    "playerStyle": "MODULE",
+    "blur": "true",
+    "elementBlur": "true",
+    "enableProgressiveBlur": "true"
+  }
+}

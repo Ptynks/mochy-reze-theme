@@ -3,7 +3,7 @@
 set -e
 cd "$(dirname "$0")"
 
-python3 -c "import json; json.load(open('module/manifest.json'))"
+python3 merge.py
 
 mkdir -p dist
 rm -f dist/reze-theme.mochyymodule.zip

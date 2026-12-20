@@ -1,0 +1,53 @@
+{
+  "bar": {
+    "tabs": [
+      {
+        "tab": "home",
+        "iconOn": "icons/coffee.png",
+        "icon": "icons/coffee-outline.png"
+      },
+      {
+        "tab": "search",
+        "iconOn": "icons/flower.png",
+        "icon": "icons/flower-outline.png"
+      },
+      {
+        "tab": "library",
+        "iconOn": "icons/bouquet.png",
+        "icon": "icons/bouquet-outline.png"
+      },
+      "settings"
+    ],
+    "height": 64,
+    "side": 24,
+    "corner": 22,
+    "glass": true,
+    "colors": [
+      "#FF1E1E26",
+      "#FF121216"
+    ],
+    "labels": "selected",
+    "iconSize": 30,
+    "color": "#9CA3AF",
+    "active": "#F4F4F6",
+    "indicator": {
+      "type": "glow",
+      "corner": 22,
+      "stroke": 2,
+      "color": "#4c3096"
+    },
+    "outline": true,
+    "shadow": false,
+    "designWidth": 393,
+    "collapse": {
+      "onScroll": true,
+      "when": "collapseBar",
+      "threshold": 50,
+      "standalone": "search",
+      "mergeWhenExpanded": false,
+      "mergeMini": true,
+      "height": 48,
+      "gap": 12
+    }
+  }
+}

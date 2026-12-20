@@ -1,0 +1,17 @@
+{
+  "id": "reze-theme",
+  "name": "Reze Theme",
+  "version": "0.17.2",
+  "description": "Reze — violet trầm, viền hairline, góc dứt khoát, Space Grotesk",
+  "author": "ptynks",
+  "icon": "icon.png",
+  "banner": "images/banner.gif",
+  "category": "looks",
+  "subcategory": "theme",
+  "font": {
+    "regular": "fonts/SpaceGrotesk-Regular.ttf",
+    "bold": "fonts/SpaceGrotesk-Bold.ttf",
+    "scope": "app"
+  },
+  "settings": []
+}

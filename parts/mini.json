@@ -1,0 +1,56 @@
+{
+  "mini": {
+    "background": [
+      {
+        "type": "image",
+        "image": "images/fill.gif"
+      }
+    ],
+    "align": "start",
+    "padding": 8,
+    "keyframes": {
+      "pop": {
+        "40%": {
+          "scale": 1.3
+        }
+      }
+    },
+    "blocks": [
+      {
+        "type": "column",
+        "gap": 0,
+        "blocks": [
+          {
+            "type": "title",
+            "size": 13,
+            "weight": "bold",
+            "lines": 1,
+            "color": "ink"
+          },
+          {
+            "type": "text",
+            "text": "{line}",
+            "size": 11,
+            "lines": 1,
+            "color": "accent"
+          }
+        ]
+      },
+      {
+        "type": "button",
+        "action": "playPause",
+        "image": "icons/pause.png",
+        "imageOn": "icons/play.png",
+        "fill": "#00000000",
+        "size": 42
+      },
+      {
+        "type": "button",
+        "action": "next",
+        "image": "icons/skip-next.png",
+        "fill": "#00000000",
+        "size": 50
+      }
+    ]
+  }
+}

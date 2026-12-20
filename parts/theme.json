@@ -1,0 +1,17 @@
+{
+  "theme": {
+    "corners": "mochy",
+    "outline": 1,
+    "colors": {
+      "background": "#121216",
+      "surface": "#1E1E26",
+      "ink": "#F4F4F6",
+      "muted": "#9CA3AF",
+      "accent": "#4c3096",
+      "line": "#1FF4F4F6",
+      "press": "#FF4D2D"
+    },
+    "press": "mochy",
+    "motion": "mochy"
+  }
+}

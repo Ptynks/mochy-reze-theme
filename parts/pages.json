@@ -1,0 +1,64 @@
+{
+  "pages": [
+    {
+      "id": "reze-settings",
+      "title": "Reze Theme",
+      "subtitle": "Mini player background & app options",
+      "icon": "icon.png",
+      "inSettings": true,
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#121216",
+          "#1E1E26"
+        ]
+      },
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Reze Theme"
+        },
+        {
+          "type": "text",
+          "text": "Chọn nền cho pill mini player."
+        },
+        {
+          "type": "card",
+          "glass": 16,
+          "blocks": [
+            {
+              "type": "setting",
+              "key": "miniBgMode"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "App settings"
+        },
+        {
+          "type": "card",
+          "glass": 16,
+          "blocks": [
+            {
+              "type": "appSetting",
+              "key": "blur"
+            },
+            {
+              "type": "appSetting",
+              "key": "pureBlack"
+            },
+            {
+              "type": "appSetting",
+              "key": "dynamicTheme"
+            },
+            {
+              "type": "appSetting",
+              "key": "coverRounding"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
